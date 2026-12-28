@@ -1,5 +1,10 @@
 /* style.css */
 
+html, body {
+    overflow-x: clip;
+    max-width: 100%;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
@@ -34,8 +39,33 @@
 
 /* Navbar glass effect */
 .nav-scrolled {
-    background-color: rgba(9, 10, 15, 0.8);
+    background-color: rgba(9, 10, 15, 0.85);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(31, 41, 55, 1);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom range slider for Turbojet PCA live simulator */
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #38bdf8;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border: none;
+    border-radius: 50%;
+    background: #38bdf8;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
 }
